@@ -1,0 +1,8 @@
+{
+  "version": "0.9.8",
+  "notes": "Automatic update checks are now available on macOS.\nDownload from the dashboard and choose when to restart.",
+  "downloadBytes": 124704927,
+  "platform": "darwin",
+  "arch": "arm64",
+  "requiredBytes": 797402171
+}
