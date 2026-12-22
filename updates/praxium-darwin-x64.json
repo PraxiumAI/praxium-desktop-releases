@@ -1,8 +1,8 @@
 {
-  "version": "0.9.8",
-  "notes": "Automatic update checks are now available on macOS.\nDownload from the dashboard and choose when to restart.",
-  "downloadBytes": 131728357,
+  "version": "0.9.9",
+  "notes": "This maintenance release verifies the macOS update process.\nYour viewer features are unchanged.",
+  "downloadBytes": 131728256,
   "platform": "darwin",
   "arch": "x64",
-  "requiredBytes": 817701413
+  "requiredBytes": 817701312
 }
