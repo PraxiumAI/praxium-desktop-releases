@@ -1,8 +1,8 @@
 {
-  "version": "0.9.9",
-  "notes": "This maintenance release verifies the macOS update process.\nYour viewer features are unchanged.",
-  "downloadBytes": 124704841,
+  "version": "0.9.10",
+  "notes": "Connect your Praxium account with Google or keep working locally.\nOrganize folders and collections faster, see clearer scan progress and manage installed plugins.",
+  "downloadBytes": 124707175,
   "platform": "darwin",
   "arch": "arm64",
-  "requiredBytes": 797402085
+  "requiredBytes": 797430529
 }
