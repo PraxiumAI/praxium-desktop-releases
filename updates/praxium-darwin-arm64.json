@@ -1,8 +1,8 @@
 {
-  "version": "0.9.12",
-  "notes": "Maintenance release for macOS. This version also improves the Windows title bar, taskbar icon and dashboard scrollbar.",
-  "downloadBytes": 124721258,
+  "version": "0.10.2",
+  "notes": "Import files and folders by dragging them into the study list. Review each scan in one results dialog and reorder folders in the sidebar.\nThis release also refines viewer controls, improves DBT view alignment and adds auto-hiding window controls on Windows.",
+  "downloadBytes": 124720831,
   "platform": "darwin",
   "arch": "arm64",
-  "requiredBytes": 797484802
+  "requiredBytes": 797475769
 }
