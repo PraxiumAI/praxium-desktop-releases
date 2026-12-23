@@ -1,8 +1,8 @@
 {
-  "version": "0.10.2",
-  "notes": "Import files and folders by dragging them into the study list. Review each scan in one results dialog and reorder folders in the sidebar.\nThis release also refines viewer controls, improves DBT view alignment and adds auto-hiding window controls on Windows.",
-  "downloadBytes": 131744358,
+  "version": "0.10.3",
+  "notes": "Maintenance release for macOS. This version also improves window controls and header layout on Windows.",
+  "downloadBytes": 131744165,
   "platform": "darwin",
   "arch": "x64",
-  "requiredBytes": 817775108
+  "requiredBytes": 817771927
 }
