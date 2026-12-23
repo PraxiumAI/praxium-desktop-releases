@@ -1,8 +1,12 @@
 {
-  "version": "0.10.3",
-  "notes": "Maintenance release for macOS. This version also improves window controls and header layout on Windows.",
-  "downloadBytes": 124720693,
+  "version": "0.10.5",
+  "notes": "A smaller update notification keeps more of the dashboard visible. Open What’s new for the full release notes.\nMac updates can now download just the changes since the previous public release. The full download is still available if needed.\nDBT frame loading now limits memory use. We also fixed the right edge of the active viewer pane at fractional display scaling.\n\n## Русский\nКомпактное уведомление об обновлении оставляет больше места для рабочего списка. Подробности доступны по кнопке «Что нового».\nНа Mac можно загружать только изменения с предыдущей публичной версии. При необходимости приложение скачает полный пакет.\nПри загрузке кадров томосинтеза приложение ограничивает расход памяти. Исправили отображение правой границы активной области просмотра при дробном масштабе экрана.",
+  "downloadBytes": 124727486,
   "platform": "darwin",
   "arch": "arm64",
-  "requiredBytes": 797472643
+  "delta": {
+    "from_version": "0.10.3",
+    "size": 248790
+  },
+  "requiredBytes": 797774804
 }
