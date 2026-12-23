@@ -1,8 +1,8 @@
 {
-  "version": "0.9.10",
-  "notes": "Connect your Praxium account with Google or keep working locally.\nOrganize folders and collections faster, see clearer scan progress and manage installed plugins.",
-  "downloadBytes": 131730628,
+  "version": "0.9.12",
+  "notes": "Maintenance release for macOS. This version also improves the Windows title bar, taskbar icon and dashboard scrollbar.",
+  "downloadBytes": 131744722,
   "platform": "darwin",
   "arch": "x64",
-  "requiredBytes": 817729794
+  "requiredBytes": 817784078
 }
