@@ -1,12 +1,12 @@
 {
-  "version": "0.10.6",
-  "notes": "This release adds smaller updates for Windows and Ubuntu. On Mac, Praxium continues to download only the changes when updating from v0.10.5. You choose when to restart.\n\n## Русский\nТеперь небольшие обновления поддерживаются и в Windows, и в Ubuntu. На Mac при переходе с v0.10.5 Praxium по-прежнему загружает только изменения. Вы сами выбираете момент перезапуска.",
-  "downloadBytes": 131752316,
+  "version": "0.10.8",
+  "notes": "Praxium Desktop 0.10.8\n\nImport history records each import with its date, source paths, and accepted or rejected files. Open recent imports from the sidebar, browse the complete history, and clear the history while keeping your studies.\n\nThis release restores the compact Account screen and linked profile photo, refines folder and source dialogs, improves Russian translations, and shows matching monochrome layout icons. Viewer shortcuts work immediately after mouse selections, including holding Space to pan. Settings use transparent checkboxes and clearer controls.\n\nPlugin runtime downloads are reused and Windows inference timeouts are handled more reliably.\n\n## Русский\nИстория импортов хранит дату, пути к источникам и сведения о принятых и отклонённых файлах. Открывайте последние импорты из боковой панели, просматривайте полную историю и очищайте её с сохранением исследований.\n\nВосстановлен компактный экран аккаунта и фото профиля. Улучшены окна папок и источников, русские переводы, монохромные значки раскладок и элементы настроек. Горячие клавиши работают сразу после выбора мышью, включая перемещение при удержании пробела.\n\nПовторно используются загруженные компоненты плагинов, улучшена обработка тайм-аутов анализа в Windows.",
+  "downloadBytes": 131758428,
   "platform": "darwin",
   "arch": "x64",
   "delta": {
-    "from_version": "0.10.5",
-    "size": 70538
+    "from_version": "0.10.6",
+    "size": 137298
   },
-  "requiredBytes": 817902020
+  "requiredBytes": 818002230
 }
