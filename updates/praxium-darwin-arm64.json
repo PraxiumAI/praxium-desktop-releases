@@ -1,12 +1,12 @@
 {
-  "version": "0.10.8",
-  "notes": "Praxium Desktop 0.10.8\n\nImport history records each import with its date, source paths, and accepted or rejected files. Open recent imports from the sidebar, browse the complete history, and clear the history while keeping your studies.\n\nThis release restores the compact Account screen and linked profile photo, refines folder and source dialogs, improves Russian translations, and shows matching monochrome layout icons. Viewer shortcuts work immediately after mouse selections, including holding Space to pan. Settings use transparent checkboxes and clearer controls.\n\nPlugin runtime downloads are reused and Windows inference timeouts are handled more reliably.\n\n## Русский\nИстория импортов хранит дату, пути к источникам и сведения о принятых и отклонённых файлах. Открывайте последние импорты из боковой панели, просматривайте полную историю и очищайте её с сохранением исследований.\n\nВосстановлен компактный экран аккаунта и фото профиля. Улучшены окна папок и источников, русские переводы, монохромные значки раскладок и элементы настроек. Горячие клавиши работают сразу после выбора мышью, включая перемещение при удержании пробела.\n\nПовторно используются загруженные компоненты плагинов, улучшена обработка тайм-аутов анализа в Windows.",
-  "downloadBytes": 124734974,
+  "version": "0.10.10",
+  "notes": "- Import DICOM studies directly from ZIP archives using drag-and-drop, file selection or folder scanning.\n- Open supported DICOM images up to 2 GiB with bounded frame reads.\n- View clearer scan results with archive paths, import dates and localized error messages.\n- Enjoy equal-width update buttons and concise feature lists in release notes.\n\n## Русский\n- Импортируйте исследования DICOM из ZIP-архивов перетаскиванием, выбором файла или сканированием папки.\n- Открывайте поддерживаемые DICOM-файлы до 2 ГиБ с покадровым чтением.\n- Просматривайте обновлённые результаты сканирования с путями к архивам, датами импорта и понятными сообщениями об ошибках.\n- Используйте одинаковые по ширине кнопки обновления и краткие списки изменений.",
+  "downloadBytes": 124743987,
   "platform": "darwin",
   "arch": "arm64",
   "delta": {
-    "from_version": "0.10.6",
-    "size": 137362
+    "from_version": "0.10.8",
+    "size": 140066
   },
-  "requiredBytes": 797703028
+  "requiredBytes": 797793205
 }
