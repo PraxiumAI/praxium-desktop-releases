@@ -1,13 +1,18 @@
 {
-  "version": "0.10.14",
-  "notes": "- Compare up to six MRI phases and follow a point across series with the 3D cursor.\n- Measure elliptical regions, plot signal changes over time and read existing ADC maps.\n- Switch between Praxium, RadiAnt and Horos shortcuts and customize your Praxium keys.\n- View images pixel for pixel or at life size with per-display calibration.\n\n## Русский\n- Сравнивайте до шести фаз МРТ и находите одну и ту же точку в разных сериях с помощью 3D-курсора.\n- Измеряйте сигнал в эллиптической области, стройте кривые накопления контраста и смотрите значения на готовых картах ADC.\n- Выбирайте сочетания клавиш Praxium, RadiAnt или Horos и настраивайте клавиши в профиле Praxium.\n- Просматривайте снимки пиксель в пиксель или в натуральную величину с калибровкой для каждого экрана.",
-  "downloadBytes": 124781700,
+  "version": "0.10.16",
+  "notes": "- Change how images sync from the toolbar, with separate controls for each modality.\n- Rescan all available local sources from one menu and open import history from Library.\n- Check for updates and find support from your profile menu.\n\n## Русский\n- Настраивайте синхронизацию снимков на панели инструментов отдельно для каждой модальности.\n- Сканируйте все доступные локальные источники из одного меню и открывайте историю импортов в библиотеке.\n- Проверяйте обновления и находите контакты поддержки в меню профиля.",
+  "downloadBytes": 124790443,
   "platform": "darwin",
   "arch": "arm64",
-  "unpackedBytes": 284188442,
+  "unpackedBytes": 284219562,
   "delta": {
-    "from_version": "0.10.10",
-    "size": 186994
+    "from_version": "0.10.14",
+    "size": 143742
   },
-  "requiredBytes": 798203178
+  "apfs": {
+    "changedBytes": 14962688,
+    "size": 5798476,
+    "sha256": "df86f8f4f8df1905ad77954cbb43b26df4bb91673354d207bdd419e525a6843b"
+  },
+  "requiredBytes": 798230909
 }
