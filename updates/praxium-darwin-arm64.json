@@ -1,12 +1,13 @@
 {
-  "version": "0.10.10",
-  "notes": "- Import DICOM studies directly from ZIP archives using drag-and-drop, file selection or folder scanning.\n- Open supported DICOM images up to 2 GiB with bounded frame reads.\n- View clearer scan results with archive paths, import dates and localized error messages.\n- Enjoy equal-width update buttons and concise feature lists in release notes.\n\n## Русский\n- Импортируйте исследования DICOM из ZIP-архивов перетаскиванием, выбором файла или сканированием папки.\n- Открывайте поддерживаемые DICOM-файлы до 2 ГиБ с покадровым чтением.\n- Просматривайте обновлённые результаты сканирования с путями к архивам, датами импорта и понятными сообщениями об ошибках.\n- Используйте одинаковые по ширине кнопки обновления и краткие списки изменений.",
-  "downloadBytes": 124743987,
+  "version": "0.10.14",
+  "notes": "- Compare up to six MRI phases and follow a point across series with the 3D cursor.\n- Measure elliptical regions, plot signal changes over time and read existing ADC maps.\n- Switch between Praxium, RadiAnt and Horos shortcuts and customize your Praxium keys.\n- View images pixel for pixel or at life size with per-display calibration.\n\n## Русский\n- Сравнивайте до шести фаз МРТ и находите одну и ту же точку в разных сериях с помощью 3D-курсора.\n- Измеряйте сигнал в эллиптической области, стройте кривые накопления контраста и смотрите значения на готовых картах ADC.\n- Выбирайте сочетания клавиш Praxium, RadiAnt или Horos и настраивайте клавиши в профиле Praxium.\n- Просматривайте снимки пиксель в пиксель или в натуральную величину с калибровкой для каждого экрана.",
+  "downloadBytes": 124781700,
   "platform": "darwin",
   "arch": "arm64",
+  "unpackedBytes": 284188442,
   "delta": {
-    "from_version": "0.10.8",
-    "size": 140066
+    "from_version": "0.10.10",
+    "size": 186994
   },
-  "requiredBytes": 797793205
+  "requiredBytes": 798203178
 }
