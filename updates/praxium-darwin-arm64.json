@@ -1,18 +1,18 @@
 {
-  "version": "0.10.16",
-  "notes": "- Change how images sync from the toolbar, with separate controls for each modality.\n- Rescan all available local sources from one menu and open import history from Library.\n- Check for updates and find support from your profile menu.\n\n## Русский\n- Настраивайте синхронизацию снимков на панели инструментов отдельно для каждой модальности.\n- Сканируйте все доступные локальные источники из одного меню и открывайте историю импортов в библиотеке.\n- Проверяйте обновления и находите контакты поддержки в меню профиля.",
-  "downloadBytes": 124790443,
+  "version": "0.10.17",
+  "notes": "- Calculate a two-point ADC map from compatible DWI series and measure ADC in an ellipse to three decimal places.\n- Choose which details appear in each corner of the image, with separate previews and settings for mammography, DBT, ultrasound and MRI.\n\n## Русский\n- Рассчитывайте карту ADC по двум совместимым сериям DWI и измеряйте ADC в области эллипса с выводом трёх знаков после запятой.\n- Выбирайте, какие данные показывать в углах снимка. Для маммографии, томосинтеза, УЗИ и МРТ доступны отдельные настройки и предпросмотр.",
+  "downloadBytes": 124800836,
   "platform": "darwin",
   "arch": "arm64",
-  "unpackedBytes": 284219562,
+  "unpackedBytes": 284260969,
   "delta": {
-    "from_version": "0.10.14",
-    "size": 143742
+    "from_version": "0.10.16",
+    "size": 158102
   },
   "apfs": {
-    "changedBytes": 14962688,
-    "size": 5798476,
-    "sha256": "df86f8f4f8df1905ad77954cbb43b26df4bb91673354d207bdd419e525a6843b"
+    "changedBytes": 14786560,
+    "size": 5754789,
+    "sha256": "88936482aad1e96290c71bd0d14b15b9884b0e736db55eda411cbffbf24ccd90"
   },
-  "requiredBytes": 798230909
+  "requiredBytes": 798338476
 }
