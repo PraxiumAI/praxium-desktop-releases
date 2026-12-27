@@ -1,0 +1,427 @@
+{
+  "darwin": [
+    {
+      "version": "0.10.18",
+      "notesByLocale": {
+        "en": [
+          "Plugins will not run after this update. If you rely on plugins, stay on your current version.",
+          "Adjust slices per mouse wheel notch, trackpad sensitivity and scrolling direction in Display settings.",
+          "Scan study folders faster, especially on external drives.",
+          "See changes across skipped versions in What’s new starting with your next update."
+        ],
+        "ru": [
+          "После обновления плагины не запустятся. Если вы ими пользуетесь, оставайтесь на текущей версии.",
+          "В разделе «Отображение» настройте число срезов за шаг колеса мыши, чувствительность трекпада и направление прокрутки.",
+          "Папки с исследованиями сканируются быстрее, особенно на внешних дисках.",
+          "Начиная со следующего обновления в окне «Что нового» будут видны изменения во всех пропущенных версиях."
+        ]
+      }
+    },
+    {
+      "version": "0.10.17",
+      "notesByLocale": {
+        "en": [
+          "Calculate a two-point ADC map from compatible DWI series and measure ADC in an ellipse to three decimal places.",
+          "Choose which details appear in each corner of the image, with separate previews and settings for mammography, DBT, ultrasound and MRI."
+        ],
+        "ru": [
+          "Рассчитывайте карту ADC по двум совместимым сериям DWI и измеряйте ADC в области эллипса с выводом трёх знаков после запятой.",
+          "Выбирайте, какие данные показывать в углах снимка. Для маммографии, томосинтеза, УЗИ и МРТ доступны отдельные настройки и предпросмотр."
+        ]
+      }
+    },
+    {
+      "version": "0.10.16",
+      "notesByLocale": {
+        "en": [
+          "Change how images sync from the toolbar, with separate controls for each modality.",
+          "Rescan all available local sources from one menu and open import history from Library.",
+          "Check for updates and find support from your profile menu."
+        ],
+        "ru": [
+          "Настраивайте синхронизацию снимков на панели инструментов отдельно для каждой модальности.",
+          "Сканируйте все доступные локальные источники из одного меню и открывайте историю импортов в библиотеке.",
+          "Проверяйте обновления и находите контакты поддержки в меню профиля."
+        ]
+      }
+    },
+    {
+      "version": "0.10.14",
+      "notesByLocale": {
+        "en": [
+          "Compare up to six MRI phases and follow a point across series with the 3D cursor.",
+          "Measure elliptical regions, plot signal changes over time and read existing ADC maps.",
+          "Switch between Praxium, RadiAnt and Horos shortcuts and customize your Praxium keys.",
+          "View images pixel for pixel or at life size with per-display calibration."
+        ],
+        "ru": [
+          "Сравнивайте до шести фаз МРТ и находите одну и ту же точку в разных сериях с помощью 3D-курсора.",
+          "Измеряйте сигнал в эллиптической области, стройте кривые накопления контраста и смотрите значения на готовых картах ADC.",
+          "Выбирайте сочетания клавиш Praxium, RadiAnt или Horos и настраивайте клавиши в профиле Praxium.",
+          "Просматривайте снимки пиксель в пиксель или в натуральную величину с калибровкой для каждого экрана."
+        ]
+      }
+    },
+    {
+      "version": "0.10.10",
+      "notesByLocale": {
+        "en": [
+          "Import DICOM studies directly from ZIP archives using drag-and-drop, file selection or folder scanning.",
+          "Open supported DICOM images up to 2 GiB with bounded frame reads.",
+          "View clearer scan results with archive paths, import dates and localized error messages.",
+          "Enjoy equal-width update buttons and concise feature lists in release notes."
+        ],
+        "ru": [
+          "Импортируйте исследования DICOM из ZIP-архивов перетаскиванием, выбором файла или сканированием папки.",
+          "Открывайте поддерживаемые DICOM-файлы до 2 ГиБ с покадровым чтением.",
+          "Просматривайте обновлённые результаты сканирования с путями к архивам, датами импорта и понятными сообщениями об ошибках.",
+          "Используйте одинаковые по ширине кнопки обновления и краткие списки изменений."
+        ]
+      }
+    },
+    {
+      "version": "0.10.8",
+      "notesByLocale": {
+        "en": [
+          "Review import history, including dates, source paths and file results. Clear the history while keeping your studies."
+        ],
+        "ru": [
+          "Просматривайте историю импорта с датами, путями к источникам и результатами проверки файлов. Историю можно очистить с сохранением исследований."
+        ]
+      }
+    },
+    {
+      "version": "0.10.6",
+      "notesByLocale": {
+        "en": [
+          "Download only the changes when upgrading from 0.10.5 and choose when to restart."
+        ],
+        "ru": [
+          "При обновлении с версии 0.10.5 загружайте только изменения и выбирайте время перезапуска."
+        ]
+      }
+    },
+    {
+      "version": "0.10.5",
+      "notesByLocale": {
+        "en": [
+          "A smaller update notification keeps more of the dashboard visible. Open What’s new for the full release notes.",
+          "Mac updates can now download just the changes since the previous public release. The full download is still available if needed.",
+          "DBT frame loading now limits memory use. We also fixed the right edge of the active viewer pane at fractional display scaling."
+        ],
+        "ru": [
+          "Компактное уведомление об обновлении оставляет больше места для рабочего списка. Подробности доступны по кнопке «Что нового».",
+          "На Mac можно загружать только изменения с предыдущей публичной версии. При необходимости приложение скачает полный пакет.",
+          "При загрузке кадров томосинтеза приложение ограничивает расход памяти. Исправили отображение правой границы активной области просмотра при дробном масштабе экрана."
+        ]
+      }
+    },
+    {
+      "version": "0.10.3",
+      "notesByLocale": {
+        "en": [
+          "Maintenance update."
+        ],
+        "ru": [
+          "Техническое обновление."
+        ]
+      }
+    },
+    {
+      "version": "0.10.2",
+      "notesByLocale": {
+        "en": [
+          "Drag files and folders into the study list, review scan results in one dialog and reorder folders in the sidebar."
+        ],
+        "ru": [
+          "Перетаскивайте файлы и папки в список исследований, просматривайте результаты сканирования в одном окне и меняйте порядок папок на боковой панели."
+        ]
+      }
+    },
+    {
+      "version": "0.9.12",
+      "notesByLocale": {
+        "en": [
+          "Maintenance update."
+        ],
+        "ru": [
+          "Техническое обновление."
+        ]
+      }
+    },
+    {
+      "version": "0.9.10",
+      "notesByLocale": {
+        "en": [
+          "Connect your Praxium account with Google or keep working locally.",
+          "Organize folders and collections faster, see clearer scan progress and manage installed plugins."
+        ],
+        "ru": [
+          "Входите в Praxium через Google или продолжайте работу локально.",
+          "Упорядочивайте папки и коллекции, следите за ходом сканирования и управляйте установленными плагинами."
+        ]
+      }
+    },
+    {
+      "version": "0.9.9",
+      "notesByLocale": {
+        "en": [
+          "This maintenance release verifies the macOS update process.",
+          "Your viewer features are unchanged."
+        ],
+        "ru": [
+          "Техническое обновление для проверки механизма обновления macOS. Функции просмотра остались без изменений."
+        ]
+      }
+    },
+    {
+      "version": "0.9.8",
+      "notesByLocale": {
+        "en": [
+          "Automatic update checks are now available on macOS.",
+          "Download from the dashboard and choose when to restart."
+        ],
+        "ru": [
+          "На macOS появилась автоматическая проверка обновлений. Загружайте обновления с главной страницы и выбирайте время перезапуска."
+        ]
+      }
+    }
+  ],
+  "win32": [
+    {
+      "version": "0.10.14",
+      "notesByLocale": {
+        "en": [
+          "Compare up to six MRI phases and follow a point across series with the 3D cursor.",
+          "Measure elliptical regions, plot signal changes over time and read existing ADC maps.",
+          "Switch between Praxium, RadiAnt and Horos shortcuts and customize your Praxium keys.",
+          "View images pixel for pixel or at life size with per-display calibration.",
+          "Import ZIP archives and open supported DICOM files up to 2 GiB."
+        ],
+        "ru": [
+          "Сравнивайте до шести фаз МРТ и находите одну и ту же точку в разных сериях с помощью 3D-курсора.",
+          "Измеряйте сигнал в эллиптической области, стройте кривые накопления контраста и смотрите значения на готовых картах ADC.",
+          "Выбирайте сочетания клавиш Praxium, RadiAnt или Horos и настраивайте клавиши в профиле Praxium.",
+          "Просматривайте снимки пиксель в пиксель или в натуральную величину с калибровкой для каждого экрана.",
+          "Импортируйте ZIP-архивы и открывайте поддерживаемые файлы DICOM размером до 2 ГиБ."
+        ]
+      }
+    },
+    {
+      "version": "0.10.8",
+      "notesByLocale": {
+        "en": [
+          "Review import history, including dates, source paths and file results. Clear the history while keeping your studies."
+        ],
+        "ru": [
+          "Просматривайте историю импорта с датами, путями к источникам и результатами проверки файлов. Историю можно очистить с сохранением исследований."
+        ]
+      }
+    },
+    {
+      "version": "0.10.6",
+      "notesByLocale": {
+        "en": [
+          "Praxium can now download smaller updates when a patch matches your installed version."
+        ],
+        "ru": [
+          "Praxium может загружать только изменения, если для установленной версии доступен подходящий патч."
+        ]
+      }
+    },
+    {
+      "version": "0.10.5",
+      "notesByLocale": {
+        "en": [
+          "A smaller update notification keeps more of the dashboard visible. Open What’s new for the full release notes.",
+          "DBT frame loading now limits memory use. We also fixed the right edge of the active viewer pane at fractional display scaling."
+        ],
+        "ru": [
+          "Компактное уведомление об обновлении оставляет больше места для рабочего списка. Подробности доступны по кнопке «Что нового».",
+          "При загрузке кадров томосинтеза приложение ограничивает расход памяти. Исправили отображение правой границы активной области просмотра при дробном масштабе экрана."
+        ]
+      }
+    },
+    {
+      "version": "0.10.3",
+      "notesByLocale": {
+        "en": [
+          "Window controls now share the top row with the viewer and dashboard, leaving more room for studies."
+        ],
+        "ru": [
+          "Кнопки управления окном теперь встроены в верхнюю панель, чтобы оставить больше места для исследований."
+        ]
+      }
+    },
+    {
+      "version": "0.10.2",
+      "notesByLocale": {
+        "en": [
+          "Drag files and folders into the study list, review scan results in one dialog and reorder folders in the sidebar."
+        ],
+        "ru": [
+          "Перетаскивайте файлы и папки в список исследований, просматривайте результаты сканирования в одном окне и меняйте порядок папок на боковой панели."
+        ]
+      }
+    },
+    {
+      "version": "0.9.12",
+      "notesByLocale": {
+        "en": [
+          "On Windows, the menus now share a dark title bar, the taskbar icon is easier to read, and the dashboard scrollbar fades when idle."
+        ],
+        "ru": [
+          "В меню появилась тёмная строка заголовка, значок на панели задач стал заметнее, а полоса прокрутки теперь скрывается при бездействии."
+        ]
+      }
+    },
+    {
+      "version": "0.9.10",
+      "notesByLocale": {
+        "en": [
+          "Connect your Praxium account with Google or keep working locally.",
+          "Organize folders and collections faster, see clearer scan progress and manage installed plugins."
+        ],
+        "ru": [
+          "Входите в Praxium через Google или продолжайте работу локально.",
+          "Упорядочивайте папки и коллекции, следите за ходом сканирования и управляйте установленными плагинами."
+        ]
+      }
+    },
+    {
+      "version": "0.9.6",
+      "notesByLocale": {
+        "en": [
+          "Zooming now stays proportional for images with rectangular pixels when using CPU rendering."
+        ],
+        "ru": [
+          "При рендеринге на процессоре масштабирование сохраняет пропорции снимков с прямоугольными пикселями."
+        ]
+      }
+    },
+    {
+      "version": "0.9.3",
+      "notesByLocale": {
+        "en": [
+          "Signed Windows installer with the GitHub update channel. Updates download on request and install after an explicit restart."
+        ],
+        "ru": [
+          "Подписанный установщик Windows с каналом обновлений через GitHub. Обновления загружаются по запросу и устанавливаются после перезапуска."
+        ]
+      }
+    }
+  ],
+  "linux": [
+    {
+      "version": "0.10.14",
+      "notesByLocale": {
+        "en": [
+          "Compare up to six MRI phases and follow a point across series with the 3D cursor.",
+          "Measure elliptical regions, plot signal changes over time and read existing ADC maps.",
+          "Switch between Praxium, RadiAnt and Horos shortcuts and customize your Praxium keys.",
+          "View images pixel for pixel or at life size with per-display calibration.",
+          "Import ZIP archives and open supported DICOM files up to 2 GiB."
+        ],
+        "ru": [
+          "Сравнивайте до шести фаз МРТ и находите одну и ту же точку в разных сериях с помощью 3D-курсора.",
+          "Измеряйте сигнал в эллиптической области, стройте кривые накопления контраста и смотрите значения на готовых картах ADC.",
+          "Выбирайте сочетания клавиш Praxium, RadiAnt или Horos и настраивайте клавиши в профиле Praxium.",
+          "Просматривайте снимки пиксель в пиксель или в натуральную величину с калибровкой для каждого экрана.",
+          "Импортируйте ZIP-архивы и открывайте поддерживаемые файлы DICOM размером до 2 ГиБ."
+        ]
+      }
+    },
+    {
+      "version": "0.10.8",
+      "notesByLocale": {
+        "en": [
+          "Review import history, including dates, source paths and file results. Clear the history while keeping your studies."
+        ],
+        "ru": [
+          "Просматривайте историю импорта с датами, путями к источникам и результатами проверки файлов. Историю можно очистить с сохранением исследований."
+        ]
+      }
+    },
+    {
+      "version": "0.10.6",
+      "notesByLocale": {
+        "en": [
+          "Praxium can now download smaller updates when a patch matches your installed version."
+        ],
+        "ru": [
+          "Praxium может загружать только изменения, если для установленной версии доступен подходящий патч."
+        ]
+      }
+    },
+    {
+      "version": "0.10.5",
+      "notesByLocale": {
+        "en": [
+          "A smaller update notification keeps more of the dashboard visible. Open What’s new for the full release notes.",
+          "DBT frame loading now limits memory use. We also fixed the right edge of the active viewer pane at fractional display scaling."
+        ],
+        "ru": [
+          "Компактное уведомление об обновлении оставляет больше места для рабочего списка. Подробности доступны по кнопке «Что нового».",
+          "При загрузке кадров томосинтеза приложение ограничивает расход памяти. Исправили отображение правой границы активной области просмотра при дробном масштабе экрана."
+        ]
+      }
+    },
+    {
+      "version": "0.10.3",
+      "notesByLocale": {
+        "en": [
+          "Maintenance update."
+        ],
+        "ru": [
+          "Техническое обновление."
+        ]
+      }
+    },
+    {
+      "version": "0.10.2",
+      "notesByLocale": {
+        "en": [
+          "Drag files and folders into the study list, review scan results in one dialog and reorder folders in the sidebar."
+        ],
+        "ru": [
+          "Перетаскивайте файлы и папки в список исследований, просматривайте результаты сканирования в одном окне и меняйте порядок папок на боковой панели."
+        ]
+      }
+    },
+    {
+      "version": "0.9.12",
+      "notesByLocale": {
+        "en": [
+          "Maintenance update."
+        ],
+        "ru": [
+          "Техническое обновление."
+        ]
+      }
+    },
+    {
+      "version": "0.9.10",
+      "notesByLocale": {
+        "en": [
+          "Connect your Praxium account with Google or keep working locally.",
+          "Organize folders and collections faster, see clearer scan progress and manage installed plugins."
+        ],
+        "ru": [
+          "Входите в Praxium через Google или продолжайте работу локально.",
+          "Упорядочивайте папки и коллекции, следите за ходом сканирования и управляйте установленными плагинами."
+        ]
+      }
+    },
+    {
+      "version": "0.9.6",
+      "notesByLocale": {
+        "en": [
+          "On Ubuntu, open DICOM files and DICOMDIR directly from the desktop and use the dashboard to check for new packages."
+        ],
+        "ru": [
+          "В Ubuntu открывайте файлы DICOM и DICOMDIR прямо с рабочего стола и проверяйте наличие новых пакетов на главной странице."
+        ]
+      }
+    }
+  ]
+}

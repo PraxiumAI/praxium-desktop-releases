@@ -1,18 +1,27 @@
 {
-  "version": "0.10.17",
-  "notes": "- Calculate a two-point ADC map from compatible DWI series and measure ADC in an ellipse to three decimal places.\n- Choose which details appear in each corner of the image, with separate previews and settings for mammography, DBT, ultrasound and MRI.\n\n## Русский\n- Рассчитывайте карту ADC по двум совместимым сериям DWI и измеряйте ADC в области эллипса с выводом трёх знаков после запятой.\n- Выбирайте, какие данные показывать в углах снимка. Для маммографии, томосинтеза, УЗИ и МРТ доступны отдельные настройки и предпросмотр.",
-  "downloadBytes": 131824347,
+  "version": "0.10.18",
+  "notes": "- Plugins will not run after this update. If you rely on plugins, stay on your current version.\n- Adjust slices per mouse wheel notch, trackpad sensitivity and scrolling direction in Display settings.\n- Scan study folders faster, especially on external drives.\n- See changes across skipped versions in What’s new starting with your next update.",
+  "notesByLocale": {
+    "en": [
+      "Plugins will not run after this update. If you rely on plugins, stay on your current version.",
+      "Adjust slices per mouse wheel notch, trackpad sensitivity and scrolling direction in Display settings.",
+      "Scan study folders faster, especially on external drives.",
+      "See changes across skipped versions in What’s new starting with your next update."
+    ],
+    "ru": [
+      "После обновления плагины не запустятся. Если вы ими пользуетесь, оставайтесь на текущей версии.",
+      "В разделе «Отображение» настройте число срезов за шаг колеса мыши, чувствительность трекпада и направление прокрутки.",
+      "Папки с исследованиями сканируются быстрее, особенно на внешних дисках.",
+      "Начиная со следующего обновления в окне «Что нового» будут видны изменения во всех пропущенных версиях."
+    ]
+  },
+  "downloadBytes": 131785873,
   "platform": "darwin",
   "arch": "x64",
-  "unpackedBytes": 290899195,
+  "unpackedBytes": 290817489,
   "delta": {
-    "from_version": "0.10.16",
-    "size": 158930
+    "from_version": "0.10.17",
+    "size": 138934
   },
-  "apfs": {
-    "changedBytes": 14794752,
-    "size": 5744139,
-    "sha256": "b246841dbb689e98c15de21144c24b1c08c21961fa4618718dc9fb3b79e8f6ac"
-  },
-  "requiredBytes": 818639267
+  "requiredBytes": 818417385
 }
