@@ -1,27 +1,32 @@
 {
-  "version": "0.10.18",
-  "notes": "- Plugins will not run after this update. If you rely on plugins, stay on your current version.\n- Adjust slices per mouse wheel notch, trackpad sensitivity and scrolling direction in Display settings.\n- Scan study folders faster, especially on external drives.\n- See changes across skipped versions in What’s new starting with your next update.",
+  "version": "0.10.19",
+  "notes": "- Plugins are unavailable in this build. If you rely on plugins, keep your current working version.\n- Explore the interactive Kaiser Score tree for breast MRI masses and review suggested BI-RADS assessments for each side.\n- Select an MRI finding to jump to its middle slice and activate the ROI.\n- Draw an ellipse on a subtraction image to view the contrast curve and matching outlines on the original dynamic phases.",
   "notesByLocale": {
     "en": [
-      "Plugins will not run after this update. If you rely on plugins, stay on your current version.",
-      "Adjust slices per mouse wheel notch, trackpad sensitivity and scrolling direction in Display settings.",
-      "Scan study folders faster, especially on external drives.",
-      "See changes across skipped versions in What’s new starting with your next update."
+      "Plugins are unavailable in this build. If you rely on plugins, keep your current working version.",
+      "Explore the interactive Kaiser Score tree for breast MRI masses and review suggested BI-RADS assessments for each side.",
+      "Select an MRI finding to jump to its middle slice and activate the ROI.",
+      "Draw an ellipse on a subtraction image to view the contrast curve and matching outlines on the original dynamic phases."
     ],
     "ru": [
-      "После обновления плагины не запустятся. Если вы ими пользуетесь, оставайтесь на текущей версии.",
-      "В разделе «Отображение» настройте число срезов за шаг колеса мыши, чувствительность трекпада и направление прокрутки.",
-      "Папки с исследованиями сканируются быстрее, особенно на внешних дисках.",
-      "Начиная со следующего обновления в окне «Что нового» будут видны изменения во всех пропущенных версиях."
+      "В этой версии плагины недоступны. Если вы ими пользуетесь, сохраните текущую рабочую версию приложения.",
+      "Откройте интерактивное дерево Kaiser Score для образований на МРТ молочных желёз и проверьте предложенные категории BI-RADS для каждой стороны.",
+      "Выберите находку в списке МРТ, чтобы перейти к среднему срезу и выделить ROI.",
+      "Нарисуйте эллипс на субтракции, чтобы увидеть кривую накопления контраста и контуры области на исходных динамических фазах."
     ]
   },
-  "downloadBytes": 124762393,
+  "downloadBytes": 124768554,
   "platform": "darwin",
   "arch": "arm64",
-  "unpackedBytes": 284179263,
+  "unpackedBytes": 284209542,
   "delta": {
-    "from_version": "0.10.17",
-    "size": 138382
+    "from_version": "0.10.18",
+    "size": 141738
   },
-  "requiredBytes": 798116901
+  "apfs": {
+    "changedBytes": 14680064,
+    "size": 5717646,
+    "sha256": "dc486e0d7a2d2416103d59f389a13ee7459e6c7974304fdab7172dd1b28da743"
+  },
+  "requiredBytes": 798186976
 }

@@ -1,6 +1,23 @@
 {
   "darwin": [
     {
+      "version": "0.10.19",
+      "notesByLocale": {
+        "en": [
+          "Plugins are unavailable in this build. If you rely on plugins, keep your current working version.",
+          "Explore the interactive Kaiser Score tree for breast MRI masses and review suggested BI-RADS assessments for each side.",
+          "Select an MRI finding to jump to its middle slice and activate the ROI.",
+          "Draw an ellipse on a subtraction image to view the contrast curve and matching outlines on the original dynamic phases."
+        ],
+        "ru": [
+          "В этой версии плагины недоступны. Если вы ими пользуетесь, сохраните текущую рабочую версию приложения.",
+          "Откройте интерактивное дерево Kaiser Score для образований на МРТ молочных желёз и проверьте предложенные категории BI-RADS для каждой стороны.",
+          "Выберите находку в списке МРТ, чтобы перейти к среднему срезу и выделить ROI.",
+          "Нарисуйте эллипс на субтракции, чтобы увидеть кривую накопления контраста и контуры области на исходных динамических фазах."
+        ]
+      }
+    },
+    {
       "version": "0.10.18",
       "notesByLocale": {
         "en": [
@@ -189,6 +206,25 @@
   ],
   "win32": [
     {
+      "version": "0.10.19",
+      "notesByLocale": {
+        "en": [
+          "Plugins are unavailable in this build. If you rely on plugins, keep your current working version.",
+          "Explore the interactive Kaiser Score tree for breast MRI masses and review suggested BI-RADS assessments for each side.",
+          "Select an MRI finding to jump to its middle slice and activate the ROI.",
+          "Draw an ellipse on a subtraction image to view the contrast curve and matching outlines on the original dynamic phases.",
+          "Calculate ADC maps from compatible DWI series, adjust scrolling and scan folders faster."
+        ],
+        "ru": [
+          "В этой версии плагины недоступны. Если вы ими пользуетесь, сохраните текущую рабочую версию приложения.",
+          "Откройте интерактивное дерево Kaiser Score для образований на МРТ молочных желёз и проверьте предложенные категории BI-RADS для каждой стороны.",
+          "Выберите находку в списке МРТ, чтобы перейти к среднему срезу и выделить ROI.",
+          "Нарисуйте эллипс на субтракции, чтобы увидеть кривую накопления контраста и контуры области на исходных динамических фазах.",
+          "Рассчитывайте карты ADC по совместимым сериям DWI, настраивайте прокрутку и сканируйте папки быстрее."
+        ]
+      }
+    },
+    {
       "version": "0.10.14",
       "notesByLocale": {
         "en": [
@@ -312,6 +348,25 @@
     }
   ],
   "linux": [
+    {
+      "version": "0.10.19",
+      "notesByLocale": {
+        "en": [
+          "Plugins are unavailable in this build. If you rely on plugins, keep your current working version.",
+          "Explore the interactive Kaiser Score tree for breast MRI masses and review suggested BI-RADS assessments for each side.",
+          "Select an MRI finding to jump to its middle slice and activate the ROI.",
+          "Draw an ellipse on a subtraction image to view the contrast curve and matching outlines on the original dynamic phases.",
+          "Calculate ADC maps from compatible DWI series, adjust scrolling and scan folders faster."
+        ],
+        "ru": [
+          "В этой версии плагины недоступны. Если вы ими пользуетесь, сохраните текущую рабочую версию приложения.",
+          "Откройте интерактивное дерево Kaiser Score для образований на МРТ молочных желёз и проверьте предложенные категории BI-RADS для каждой стороны.",
+          "Выберите находку в списке МРТ, чтобы перейти к среднему срезу и выделить ROI.",
+          "Нарисуйте эллипс на субтракции, чтобы увидеть кривую накопления контраста и контуры области на исходных динамических фазах.",
+          "Рассчитывайте карты ADC по совместимым сериям DWI, настраивайте прокрутку и сканируйте папки быстрее."
+        ]
+      }
+    },
     {
       "version": "0.10.14",
       "notesByLocale": {
